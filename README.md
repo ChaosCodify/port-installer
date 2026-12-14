@@ -1,3 +1,7 @@
+> **Archived.** I stopped work on this on 14 December 2026. The code stays
+> readable and the history stays; I do not plan changes. My current projects are
+> on [my profile](https://github.com/ChaosCodify?tab=repositories).
+
 System.Object[]
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/chaoscodify)
